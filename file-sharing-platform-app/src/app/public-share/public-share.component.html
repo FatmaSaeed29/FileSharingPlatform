@@ -1,0 +1,16 @@
+<div class="share-container">
+  <h2>Public Share Link</h2>
+  
+  <input 
+    type="text" 
+    [value]="shareLink" 
+    readonly 
+    style="width: 350px; padding: 8px; border-radius: 6px; border: 1px solid #ccc;"
+  >
+  
+  <br><br>
+  
+  <button (click)="copyLink()" style="padding: 8px 20px; border-radius: 6px; background-color:#0e91a1; color:white; border:none; cursor:pointer;">
+    Copy
+  </button>
+</div>

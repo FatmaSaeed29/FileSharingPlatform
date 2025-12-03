@@ -1,0 +1,10 @@
+<h2>Files in Folder {{ folderId }}</h2>
+<a [routerLink]="['/upload', folderId]">⬆ Upload New File</a>
+
+<ul>
+  <li *ngFor="let f of files">
+    {{ f.fileName }} ({{ f.size }} KB)
+    |
+    <a [routerLink]="['/share', f.id]">🔗 Share</a>
+  </li>
+</ul>

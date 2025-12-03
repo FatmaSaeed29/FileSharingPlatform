@@ -1,0 +1,6 @@
+<h2>Folders</h2>
+<ul>
+  <li *ngFor="let f of folders">
+    <a [routerLink]="['/folders', f.id]">📁 {{ f.name }}</a>
+  </li>
+</ul>
